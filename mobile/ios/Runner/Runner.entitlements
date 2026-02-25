@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<!--
+    FocusShield iOS Entitlements
+
+    IMPORTANT: The com.apple.developer.family-controls entitlement must be
+    APPROVED BY APPLE before you can use Screen Time API in production.
+
+    Apply at: https://developer.apple.com/contact/request/family-controls-distribution
+
+    Until approved, Screen Time API calls will fail silently on real devices.
+    Simulator testing is possible without the entitlement.
+-->
+<plist version="1.0">
+<dict>
+    <!-- Family Controls — required for Screen Time API (must be approved by Apple) -->
+    <key>com.apple.developer.family-controls</key>
+    <true/>
+
+    <!-- Keychain Sharing — required for flutter_secure_storage -->
+    <key>keychain-access-groups</key>
+    <array>
+        <string>$(AppIdentifierPrefix)com.focusshield.app</string>
+    </array>
+
+    <!-- App Groups — for sharing data between main app and DeviceActivity extension -->
+    <key>com.apple.security.application-groups</key>
+    <array>
+        <string>group.com.focusshield.app</string>
+    </array>
+
+</dict>
+</plist>

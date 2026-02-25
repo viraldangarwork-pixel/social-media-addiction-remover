@@ -1,0 +1,118 @@
+name: focusshield
+description: FocusShield - Social Media Addiction Remover. A production-ready focus app for iOS and Android.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.3.0 <4.0.0'
+  flutter: '>=3.19.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # ─── State Management ────────────────────────────────
+  flutter_bloc: ^8.1.6
+  equatable: ^2.0.5
+
+  # ─── Dependency Injection ────────────────────────────
+  get_it: ^8.0.2
+  injectable: ^2.4.4
+
+  # ─── Firebase & Auth ─────────────────────────────────
+  firebase_core: ^3.6.0
+  firebase_auth: ^5.3.1
+  google_sign_in: ^6.2.1
+
+  # ─── Biometric Auth ──────────────────────────────────
+  local_auth: ^2.3.0
+
+  # ─── Networking ──────────────────────────────────────
+  dio: ^5.7.0
+  pretty_dio_logger: ^1.4.0
+
+  # ─── Storage ─────────────────────────────────────────
+  flutter_secure_storage: ^9.2.2
+  shared_preferences: ^2.3.3
+  drift: ^2.20.2
+  sqlite3_flutter_libs: ^0.5.24
+  path_provider: ^2.1.4
+  path: ^1.9.0
+
+  # ─── Navigation ──────────────────────────────────────
+  go_router: ^14.3.0
+
+  # ─── UI Components ───────────────────────────────────
+  flutter_animate: ^4.5.0
+  lottie: ^3.1.3
+  cached_network_image: ^3.4.1
+  shimmer: ^3.0.0
+  fl_chart: ^0.69.0
+  glass_kit: ^3.0.0
+
+  # ─── Utilities ───────────────────────────────────────
+  intl: ^0.19.0
+  collection: ^1.18.0
+  dartz: ^0.10.1
+  rxdart: ^0.28.0
+  freezed_annotation: ^2.4.4
+  json_annotation: ^4.9.0
+  permission_handler: ^11.3.1
+
+  # ─── Environment ─────────────────────────────────────
+  flutter_dotenv: ^5.2.1
+
+  # ─── Notifications ───────────────────────────────────
+  flutter_local_notifications: ^18.0.1
+
+  # ─── Device Info ─────────────────────────────────────
+  device_info_plus: ^10.1.2
+  package_info_plus: ^8.1.1
+
+  # ─── Time / Scheduling ───────────────────────────────
+  timezone: ^0.9.4
+
+  # ─── Icons ───────────────────────────────────────────
+  flutter_svg: ^2.0.10+1
+  font_awesome_flutter: ^10.7.0
+  cupertino_icons: ^1.0.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  # ─── Code Generation ─────────────────────────────────
+  build_runner: ^2.4.13
+  injectable_generator: ^2.6.2
+  freezed: ^2.5.7
+  json_serializable: ^6.8.0
+  drift_dev: ^2.20.2
+
+  # ─── Testing ─────────────────────────────────────────
+  bloc_test: ^9.1.7
+  mocktail: ^1.0.4
+
+  # ─── Linting ─────────────────────────────────────────
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+
+  # Assets
+  assets:
+    - assets/images/
+    - assets/animations/
+    - assets/icons/
+    - .env
+
+  # Fonts (add custom font if desired)
+  fonts:
+    - family: Inter
+      fonts:
+        - asset: assets/fonts/Inter-Regular.ttf
+        - asset: assets/fonts/Inter-Medium.ttf
+          weight: 500
+        - asset: assets/fonts/Inter-SemiBold.ttf
+          weight: 600
+        - asset: assets/fonts/Inter-Bold.ttf
+          weight: 700
